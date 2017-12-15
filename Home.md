@@ -24,7 +24,7 @@ errorPlacement: function(error, element) {
 Spring标签库
 
 //一对多传多个参数
-<collection property="mctProjectList" javaType="ArrayList" column="{classifyId=classify_id,minaId=minaId}"  ofType="MctProject" select="selectProjectForClassify">
+`<collection property="mctProjectList" javaType="ArrayList" column="{classifyId=classify_id,minaId=minaId}"  ofType="MctProject" select="selectProjectForClassify">`
 		
 
 http://www.haorooms.com/
