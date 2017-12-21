@@ -60,3 +60,13 @@ http://www.haorooms.com/
 	 标记
 	 
 js定义全局变量
+https://zhuanlan.zhihu.com/p/23134551?refer=evanyou
+//效果
+http://blog.csdn.net/u012421719/article/details/70889542
+
+http://www.wxapp-union.com/forum-37-1.html
+
+http://holysonll.blog.163.com/blog/static/2141390932013411113333559/
+
+//页面
+http://www.briefer.cn/
