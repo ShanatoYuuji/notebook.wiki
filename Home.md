@@ -24,7 +24,7 @@ errorPlacement: function(error, element) {
 Spring标签库
 
 //一对多传多个参数
-`<collection property="mctProjectList" javaType="ArrayList" column="{classifyId=classify_id,minaId=minaId}"  ofType="MctProject" select="selectProjectForClassify">`
+<collection property="mctProjectList" javaType="ArrayList" column="{classifyId=classify_id,minaId=minaId}"  ofType="MctProject" select="selectProjectForClassify">
 		
 
 http://www.haorooms.com/
@@ -60,6 +60,7 @@ http://www.haorooms.com/
 	 标记
 	 
 js定义全局变量
+
 https://zhuanlan.zhihu.com/p/23134551?refer=evanyou
 //效果
 http://blog.csdn.net/u012421719/article/details/70889542
