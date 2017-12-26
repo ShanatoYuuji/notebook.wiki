@@ -7,4 +7,7 @@ https://bintray.com/search?query=weex_sdk&forceAgnostic=true
 https://segmentfault.com/a/1190000008342533
 //初体验
 http://smilevenus.com/2016/07/03/%E9%98%BF%E9%87%8CWeex%E6%A1%86%E6%9E%B6Android%E5%B9%B3%E5%8F%B0%E5%88%9D%E4%BD%93%E9%AA%8C/?hmsr=toutiao.io
+//填坑
+https://segmentfault.com/a/1190000007124470
+
 
