@@ -14,6 +14,10 @@ https://segmentfault.com/a/1190000007124470
 //weex用工具
 weex包 就是weex-toolkit
 weexpack工具
+weexpack create project名
+npm install
+weexpack platform add android
+npm run build
 //其它工具
 webpack工具
 
