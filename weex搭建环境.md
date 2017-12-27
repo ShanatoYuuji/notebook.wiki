@@ -13,4 +13,3 @@ Weexpack platform add android
 更新页面
 npm run build 生成js文件
 将项目目录下的dish文件夹下的js文件放到安卓项目中
-启动安卓项目
