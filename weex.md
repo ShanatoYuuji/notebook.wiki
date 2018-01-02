@@ -20,5 +20,6 @@ weexpack platform add android
 npm run build
 //其它工具
 webpack工具
-
+//挖坑
+https://juejin.im/search?query=%E6%B7%B1%E5%85%A5Weex%E7%B3%BB%E5%88%97
 
