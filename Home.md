@@ -71,3 +71,10 @@ http://holysonll.blog.163.com/blog/static/2141390932013411113333559/
 
 //页面
 http://www.briefer.cn/
+小程序 image跟view标签上下会有空隙
+解决方案 就是可以在image那里设置vertical-align:top/bottom/text-top/text-bottom
+
+原因：图片文字等inline元素默许是跟父级元素的baseline对齐，而baseline又和父级底边有必定间距
+
+//插入语句返回id
+https://www.cnblogs.com/panxuejun/p/6180506.html
