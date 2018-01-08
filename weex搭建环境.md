@@ -1,3 +1,6 @@
+weex包 就是weex-toolkit
+weexpack工具
+webpack工具
 先安装npm 跟node
 安装 weex-toolkit
 npm install -g weex-toolkit
