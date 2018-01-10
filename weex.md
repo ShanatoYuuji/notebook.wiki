@@ -32,4 +32,5 @@ https://juejin.im/search?query=%E6%B7%B1%E5%85%A5Weex%E7%B3%BB%E5%88%97
             this.$router.push({path:'/first'});
             console.log('1122123')
         }
-
+//weex环境构建
+http://blog.csdn.net/oqqmihu123/article/details/68061302
