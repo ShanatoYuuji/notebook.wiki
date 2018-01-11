@@ -6,3 +6,5 @@ https://segmentfault.com/a/1190000007124470
 https://www.awesomes.cn/subject/vue#移动端-框架
 //小例子
 https://segmentfault.com/q/1010000007073989
+//vue项目
+https://segmentfault.com/p/1210000008583242/read?from=timeline
