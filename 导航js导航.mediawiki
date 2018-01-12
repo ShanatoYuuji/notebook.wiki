@@ -1,5 +1,2 @@
 //十年如系列
 https://segmentfault.com/a/1190000009562674
-
-//导航js系列
-https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html
