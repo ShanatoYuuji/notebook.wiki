@@ -35,4 +35,4 @@ https://juejin.im/search?query=%E6%B7%B1%E5%85%A5Weex%E7%B3%BB%E5%88%97
 //weex环境构建
 http://blog.csdn.net/oqqmihu123/article/details/68061302
 //weex 使用weexUi
-http://www.sohu.com/a/208123963_827544
+https://www.cnblogs.com/crazycode2/p/7985809.html
