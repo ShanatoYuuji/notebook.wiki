@@ -22,17 +22,9 @@ npm run build
 webpack工具
 //挖坑
 https://juejin.im/search?query=%E6%B7%B1%E5%85%A5Weex%E7%B3%BB%E5%88%97
-//页面跳转
- jumpp:function () {
-            router.push({path:'/first'});
-            // this.$router.push('/first');
-            console.log('跳转');
-        },
-        fewee:function () {
-            this.$router.push({path:'/first'});
-            console.log('1122123')
-        }
 //weex环境构建
 http://blog.csdn.net/oqqmihu123/article/details/68061302
 //weex 使用weexUi
 https://www.cnblogs.com/crazycode2/p/7985809.html
+//项目打包
+https://www.jianshu.com/p/674efb2468e4
