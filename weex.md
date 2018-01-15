@@ -30,3 +30,6 @@ https://www.cnblogs.com/crazycode2/p/7985809.html
 https://www.jianshu.com/p/674efb2468e4
 //weex-uiofficial site
 https://alibaba.github.io/weex-ui/#/cn/packages/wxc-button/
+//weex样式问题
+script跟style都要加scoped
+
