@@ -34,4 +34,5 @@ https://alibaba.github.io/weex-ui/#/cn/packages/wxc-button/
 script跟style都要加scoped
 //安装版本
 npm i --no-optional weex-toolkit@1.2.3 -g 
-
+//填坑
+在用户名下创建.xtoolkit文件夹
