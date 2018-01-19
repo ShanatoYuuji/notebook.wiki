@@ -32,4 +32,6 @@ https://www.jianshu.com/p/674efb2468e4
 https://alibaba.github.io/weex-ui/#/cn/packages/wxc-button/
 //weex样式问题
 script跟style都要加scoped
+//安装版本
+npm i --no-optional weex-toolkit@1.2.3 -g 
 
