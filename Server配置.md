@@ -15,3 +15,6 @@ pkill -9 nginx          ：强制停止Nginx
 nginx -c /path/to/nginx.conf
 平滑重启nginx：
 kill -HUP 主进程号
+//好用的软件
+静态服务资源:FastDFS
+服务资源：myCat
