@@ -38,3 +38,5 @@ npm i --no-optional weex-toolkit@1.2.3 -g
 在用户名下创建.xtoolkit文件夹
 //安装找不到关于安装weex失败，报错误找不到.toolkit /config.
 https://github.com/weexteam/weex-toolkit/issues/236#issuecomment-359154676
+//基于weex的框架
+https://github.com/bmfe
