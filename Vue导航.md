@@ -10,3 +10,5 @@ https://segmentfault.com/q/1010000007073989
 https://segmentfault.com/p/1210000008583242/read?from=timeline
 //Vue-resource 请求数据
 https://www.jianshu.com/p/3ce2bd36596e
+//请求数据基础知识
+https://www.cnblogs.com/Juphy/p/7073027.html
