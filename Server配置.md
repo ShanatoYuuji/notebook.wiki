@@ -18,3 +18,5 @@ kill -HUP 主进程号
 //好用的软件
 静态服务资源:FastDFS
 服务资源：myCat
+//配置
+http://www.linuxidc.com/Linux/2016-11/137039.htm
