@@ -14,3 +14,12 @@ https://www.jianshu.com/p/3ce2bd36596e
 https://www.cnblogs.com/Juphy/p/7073027.html
 //VUE找不到路径问题
 https://www.zhihu.com/question/40031452
+//VUE图标
+webpack.dev.conf.js 
+配置
+  new HtmlWebpackPlugin({
+      filename: 'index.html',
+      template: 'index.html',
+      inject: true,
+      favicon: './favicon.ico'
+    })
