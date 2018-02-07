@@ -18,3 +18,5 @@ c)若一个普通的子类继承了抽象父类，该抽象的父类又实现了
 http://www.importnew.com/22434.html
 //ehcache的寻找
 http://blog.csdn.net/vbirdbest/article/details/72763048
+//Lock的使用
+http://blog.csdn.net/jihaitaowangyi/article/details/52852693
