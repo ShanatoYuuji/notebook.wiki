@@ -14,3 +14,5 @@ http://www.w3school.com.cn/jsref/jsref_concat_array.asp
                 moreflag: false,
               })
 }
+//回调promise
+http://blog.csdn.net/fe_tianjiao/article/details/52512296
