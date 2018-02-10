@@ -20,3 +20,5 @@ http://www.importnew.com/22434.html
 http://blog.csdn.net/vbirdbest/article/details/72763048
 //Lock的使用
 http://blog.csdn.net/jihaitaowangyi/article/details/52852693
+//shioro的使用
+http://blog.csdn.net/lishehe/article/details/45218251
