@@ -20,8 +20,10 @@ http://www.importnew.com/22434.html
 http://blog.csdn.net/vbirdbest/article/details/72763048
 //Lock的使用
 http://blog.csdn.net/jihaitaowangyi/article/details/52852693
-//shioro的使用
+//shiro的使用
 http://blog.csdn.net/lishehe/article/details/45218251
 https://www.jianshu.com/p/5a35d0100a71
+//xiaoexample
+http://blog.csdn.net/huwen_hua/article/details/51901243
 //常见数据结构和算法
 https://www.jianshu.com/p/230e6fde9c75
