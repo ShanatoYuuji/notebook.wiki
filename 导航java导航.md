@@ -23,3 +23,5 @@ http://blog.csdn.net/jihaitaowangyi/article/details/52852693
 //shioro的使用
 http://blog.csdn.net/lishehe/article/details/45218251
 https://www.jianshu.com/p/5a35d0100a71
+//常见数据结构和算法
+https://www.jianshu.com/p/230e6fde9c75
