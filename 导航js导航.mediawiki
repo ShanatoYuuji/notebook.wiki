@@ -16,3 +16,5 @@ http://www.w3school.com.cn/jsref/jsref_concat_array.asp
 }
 //回调promise
 http://blog.csdn.net/fe_tianjiao/article/details/52512296
+//导航ts导航
+https://www.tslang.cn/docs/handbook/typescript-in-5-minutes.html
