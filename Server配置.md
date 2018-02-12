@@ -21,3 +21,5 @@ kill -HUP 主进程号
 服务资源：myCat
 //配置
 http://www.linuxidc.com/Linux/2016-11/137039.htm
+//转发配置
+https://www.cnblogs.com/hanyinglong/archive/2016/02/04/5141504.html
