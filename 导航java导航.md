@@ -31,3 +31,5 @@ https://www.jianshu.com/p/230e6fde9c75
 http://www.redisfans.com/?p=68
 //字符json串转mp json数组也可以
 http://blog.csdn.net/zknxx/article/details/52281220
+//权限shiro在项目中的配置
+http://blog.csdn.net/Jintao_Ma/article/details/72861806
