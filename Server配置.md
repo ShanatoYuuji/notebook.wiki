@@ -23,3 +23,5 @@ kill -HUP 主进程号
 http://www.linuxidc.com/Linux/2016-11/137039.htm
 //转发配置 可以写多个upstream 把file配置注释
 https://www.cnblogs.com/hanyinglong/archive/2016/02/04/5141504.html
+//配置ssl
+http://blog.csdn.net/chenggong2dm/article/details/61925938
