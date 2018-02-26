@@ -25,3 +25,4 @@ http://www.linuxidc.com/Linux/2016-11/137039.htm
 https://www.cnblogs.com/hanyinglong/archive/2016/02/04/5141504.html
 //配置ssl
 http://blog.csdn.net/chenggong2dm/article/details/61925938
+http://blog.csdn.net/thc1987/article/details/52712272
