@@ -28,3 +28,5 @@ http://blog.csdn.net/chenggong2dm/article/details/61925938
 http://blog.csdn.net/thc1987/article/details/52712272
 //文件管理
 http://blog.csdn.net/u012453843/article/details/69951920
+https://www.linuxidc.com/Linux/2016-07/133485.htm
+http://blog.csdn.net/softwave/article/details/54017095
