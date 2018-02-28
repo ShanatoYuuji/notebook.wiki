@@ -36,3 +36,5 @@ http://blog.csdn.net/Jintao_Ma/article/details/72861806
 //http://www.importnew.com/22083.html
 //SQL游标
 http://blog.csdn.net/liguo9860/article/details/50848216
+//注解动态sql
+http://blog.csdn.net/qq_32786873/article/details/78297551
