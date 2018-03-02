@@ -26,6 +26,8 @@ https://www.cnblogs.com/hanyinglong/archive/2016/02/04/5141504.html
 //配置ssl
 http://blog.csdn.net/chenggong2dm/article/details/61925938
 http://blog.csdn.net/thc1987/article/details/52712272
+//静态文件
+http://blog.csdn.net/chinabestchina/article/details/73556785
 //文件管理
 http://blog.csdn.net/u012453843/article/details/69951920
 https://www.linuxidc.com/Linux/2016-07/133485.htm
