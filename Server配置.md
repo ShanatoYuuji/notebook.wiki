@@ -31,6 +31,7 @@ http://blog.csdn.net/u012453843/article/details/69951920
 https://www.linuxidc.com/Linux/2016-07/133485.htm
 http://blog.csdn.net/softwave/article/details/54017095
 https://www.cnblogs.com/jkko123/p/6490744.html
+https://www.cnblogs.com/cnmenglang/p/6251696.html
 //cpp环境
 http://blog.csdn.net/zhaodan19861107/article/details/6924875
 //树莓派鸡汤
