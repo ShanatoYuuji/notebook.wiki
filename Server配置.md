@@ -33,3 +33,5 @@ http://blog.csdn.net/softwave/article/details/54017095
 https://www.cnblogs.com/jkko123/p/6490744.html
 //cpp环境
 http://blog.csdn.net/zhaodan19861107/article/details/6924875
+//树莓派鸡汤
+https://www.zhihu.com/question/39169653/answer/80029466
