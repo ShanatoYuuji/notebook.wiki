@@ -40,3 +40,5 @@ http://blog.csdn.net/liguo9860/article/details/50848216
 http://blog.csdn.net/qq_32786873/article/details/78297551
 //design mode
 https://www.jianshu.com/p/aeffaa60d2ee?utm_campaign=maleskine&utm_content=note&utm_medium=pc_all_hots&utm_source=recommendation
+//Proxymode
+https://www.cnblogs.com/gonjan-blog/p/6685611.html
