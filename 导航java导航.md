@@ -42,3 +42,6 @@ http://blog.csdn.net/qq_32786873/article/details/78297551
 https://www.jianshu.com/p/aeffaa60d2ee?utm_campaign=maleskine&utm_content=note&utm_medium=pc_all_hots&utm_source=recommendation
 //Proxymode
 https://www.cnblogs.com/gonjan-blog/p/6685611.html
+//boot的项目部署
+https://www.cnblogs.com/larryzeal/p/6253356.html
+http://blog.csdn.net/zhangxing52077/article/details/73008359
