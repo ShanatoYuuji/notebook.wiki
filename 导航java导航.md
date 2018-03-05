@@ -29,8 +29,6 @@ https://www.jianshu.com/p/5a35d0100a71
 http://blog.csdn.net/huwen_hua/article/details/51901243
 //常见数据结构和算法
 https://www.jianshu.com/p/230e6fde9c75
-//数据库redis设定时间过期
-http://www.redisfans.com/?p=68
 //字符json串转mp json数组也可以
 http://blog.csdn.net/zknxx/article/details/52281220
 //权限shiro在项目中的配置
