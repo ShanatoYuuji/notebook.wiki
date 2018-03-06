@@ -18,6 +18,8 @@ nginx -c /path/to/nginx.conf
 kill -HUP 主进程号
 //apt-get删除
 http://blog.csdn.net/get_set/article/details/51276609
+//ubuntu中文
+http://wiki.ubuntu.org.cn/%E9%A6%96%E9%A1%B5
 //好用的软件
 静态服务资源:FastDFS
 服务资源：myCat
