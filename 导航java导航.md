@@ -45,3 +45,5 @@ https://www.cnblogs.com/gonjan-blog/p/6685611.html
 //boot的项目部署
 https://www.cnblogs.com/larryzeal/p/6253356.html
 http://blog.csdn.net/zhangxing52077/article/details/73008359
+//快速开发平台
+http://www.jeesite.com/
