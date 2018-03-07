@@ -48,6 +48,7 @@ http://blog.csdn.net/zhaodan19861107/article/details/6924875
 https://www.jianshu.com/p/bc38ed12da1d
 //子系统的修复
 http://blog.sina.com.cn/s/blog_95df78090102wyju.html
+Get-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
 https://github.com/DDoSolitary/LxRunOffline/issues/18
 https://docs.microsoft.com/en-us/windows/wsl/troubleshooting
 //树莓派鸡汤
