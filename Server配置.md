@@ -34,6 +34,8 @@ http://blog.csdn.net/chenggong2dm/article/details/61925938
 http://blog.csdn.net/thc1987/article/details/52712272
 //静态文件
 http://blog.csdn.net/chinabestchina/article/details/73556785
+//nginx的作用
+http://blog.csdn.net/u012486840/article/details/53098890
 //共享session
 http://blog.csdn.net/u013490585/article/details/70258470
 //文件管理
