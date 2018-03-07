@@ -43,5 +43,8 @@ https://www.cnblogs.com/cnmenglang/p/6251696.html
 //cpp环境
 http://blog.csdn.net/zhaodan19861107/article/details/6924875
 //子系统的使用
+https://www.jianshu.com/p/bc38ed12da1d
+//子系统的修复
+http://blog.sina.com.cn/s/blog_95df78090102wyju.html
 //树莓派鸡汤
 https://www.zhihu.com/question/39169653/answer/80029466
