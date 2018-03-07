@@ -47,3 +47,5 @@ https://www.cnblogs.com/larryzeal/p/6253356.html
 http://blog.csdn.net/zhangxing52077/article/details/73008359
 //快速开发平台
 http://www.jeesite.com/
+//mybatis逆向
+http://blog.csdn.net/h3243212/article/details/50778937
