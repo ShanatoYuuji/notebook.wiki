@@ -22,6 +22,8 @@ http://blog.csdn.net/get_set/article/details/51276609
 http://wiki.ubuntu.org.cn/%E9%A6%96%E9%A1%B5
 //windows下配置
 https://www.cnblogs.com/saysmy/p/6609796.html
+//后台启动
+http://blog.csdn.net/c1481118216/article/details/53010963
 //好用的软件
 静态服务资源:FastDFS
 服务资源：myCat
