@@ -54,3 +54,5 @@ http://blog.csdn.net/se7en_q/article/details/47258007
 http://blog.csdn.net/a60782885/article/details/71308256
 //工具类
 https://gitee.com/loolly/hutool
+//架构
+https://gitee.com/jeegem/jeegem
