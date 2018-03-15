@@ -52,3 +52,5 @@ http://blog.csdn.net/h3243212/article/details/50778937
 //hadoop安装
 http://blog.csdn.net/se7en_q/article/details/47258007
 http://blog.csdn.net/a60782885/article/details/71308256
+//工具类
+https://gitee.com/loolly/hutool
