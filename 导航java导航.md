@@ -56,3 +56,5 @@ http://blog.csdn.net/a60782885/article/details/71308256
 https://gitee.com/loolly/hutool
 //架构
 https://gitee.com/jeegem/jeegem
+//缓存
+https://www.cnblogs.com/liuzhuqing/archive/2017/09/19/7552747.html
