@@ -58,3 +58,7 @@ https://gitee.com/loolly/hutool
 https://gitee.com/jeegem/jeegem
 //缓存
 https://www.cnblogs.com/liuzhuqing/archive/2017/09/19/7552747.html
+//数据库连接池
+c3p0
+//数据验证
+https://www.ibm.com/developerworks/cn/java/j-lo-jsr303/
