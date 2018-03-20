@@ -4,3 +4,14 @@ https://www.jianshu.com/p/7bf5dc61ca06
 http://www.redisfans.com/?p=68
 //JRedis的使用
 http://blog.csdn.net/zmx729618/article/details/56670800
+//存储过程
+DELIMITER ;;
+CREATE PROCEDURE `select_students_count`()
+BEGIN
+
+    SELECT count(id) from students;
+
+END;;
+DELIMITER ;
+//执行
+call select_students_count();
