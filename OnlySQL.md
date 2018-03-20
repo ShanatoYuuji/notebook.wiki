@@ -15,3 +15,6 @@ END;;
 DELIMITER ;
 //执行
 call select_students_count();
+//输出执行
+CALL `ges_user_count`('1', @count);
+select @count
