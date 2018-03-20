@@ -62,3 +62,4 @@ https://www.cnblogs.com/liuzhuqing/archive/2017/09/19/7552747.html
 c3p0
 //数据验证
 https://www.ibm.com/developerworks/cn/java/j-lo-jsr303/
+https://www.cnblogs.com/xiaogangfan/p/5987659.html#d
