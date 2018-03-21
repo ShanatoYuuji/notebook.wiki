@@ -18,3 +18,5 @@ call select_students_count();
 //输出执行
 CALL `ges_user_count`('1', @count);
 select @count
+//procedure使用
+https://www.cnblogs.com/shihaiming/p/6209914.html
