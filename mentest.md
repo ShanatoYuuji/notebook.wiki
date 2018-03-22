@@ -7,3 +7,5 @@ https://www.cnblogs.com/wang-meng/p/5808006.html
 http://blog.csdn.net/sun_wangdong/article/category/3041725
 //coder
 https://www.nowcoder.com/ta/leetcode
+//javamentest
+https://www.cnblogs.com/BYRans/p/Java.html
