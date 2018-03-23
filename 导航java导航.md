@@ -63,3 +63,5 @@ c3p0
 //数据验证
 https://www.ibm.com/developerworks/cn/java/j-lo-jsr303/
 https://www.cnblogs.com/xiaogangfan/p/5987659.html#d
+//lock的使用
+https://blog.csdn.net/jihaitaowangyi/article/details/52852693
