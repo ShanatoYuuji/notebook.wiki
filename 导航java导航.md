@@ -65,3 +65,5 @@ https://www.ibm.com/developerworks/cn/java/j-lo-jsr303/
 https://www.cnblogs.com/xiaogangfan/p/5987659.html#d
 //lock的使用
 https://blog.csdn.net/jihaitaowangyi/article/details/52852693
+//时间段合并
+https://blog.csdn.net/linfujian1999/article/details/54234522
