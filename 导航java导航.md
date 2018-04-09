@@ -67,3 +67,5 @@ https://www.cnblogs.com/xiaogangfan/p/5987659.html#d
 https://blog.csdn.net/jihaitaowangyi/article/details/52852693
 //时间段合并
 https://blog.csdn.net/linfujian1999/article/details/54234522
+//授权管理
+https://connect.qq.com/intro/login/
