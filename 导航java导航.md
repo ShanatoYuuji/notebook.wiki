@@ -69,3 +69,5 @@ https://blog.csdn.net/jihaitaowangyi/article/details/52852693
 https://blog.csdn.net/linfujian1999/article/details/54234522
 //授权管理
 https://connect.qq.com/intro/login/
+//生成密匙对
+KeyPairGenerator
