@@ -20,3 +20,5 @@ CALL `ges_user_count`('1', @count);
 select @count
 //procedure使用
 https://www.cnblogs.com/shihaiming/p/6209914.html
+//mybatis特殊字符串
+https://blog.csdn.net/qh_java/article/details/50755655
