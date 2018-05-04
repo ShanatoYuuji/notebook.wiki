@@ -57,3 +57,5 @@ https://github.com/DDoSolitary/LxRunOffline/issues/18
 https://docs.microsoft.com/en-us/windows/wsl/troubleshooting
 //树莓派鸡汤
 https://www.zhihu.com/question/39169653/answer/80029466
+//图片服务器
+https://blog.csdn.net/renhuaniang/article/details/46376039
