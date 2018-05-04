@@ -22,3 +22,5 @@ select @count
 https://www.cnblogs.com/shihaiming/p/6209914.html
 //mybatis特殊字符串
 https://blog.csdn.net/qh_java/article/details/50755655
+//数据库master slave
+https://www.cnblogs.com/gl-developer/p/6170423.html
