@@ -22,3 +22,5 @@ https://www.tslang.cn/docs/handbook/typescript-in-5-minutes.html
 http://es6.ruanyifeng.com/#docs/intro
 //jquery常用方法
 https://www.cnblogs.com/LeoBoy/p/5849079.html
+//jquery文档
+http://www.bejson.com/apidoc/jquery/index.html
