@@ -59,3 +59,5 @@ https://docs.microsoft.com/en-us/windows/wsl/troubleshooting
 https://www.zhihu.com/question/39169653/answer/80029466
 //图片服务器
 https://blog.csdn.net/renhuaniang/article/details/46376039
+//图片服务器
+http://v.yupoo.com/
