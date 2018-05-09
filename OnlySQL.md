@@ -24,3 +24,5 @@ https://www.cnblogs.com/shihaiming/p/6209914.html
 https://blog.csdn.net/qh_java/article/details/50755655
 //数据库master slave
 https://www.cnblogs.com/gl-developer/p/6170423.html
+//resultMap去重
+https://www.linuxprobe.com/mybatis-resultmap.html
