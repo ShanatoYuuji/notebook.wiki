@@ -40,3 +40,5 @@ npm i --no-optional weex-toolkit@1.2.3 -g
 https://github.com/weexteam/weex-toolkit/issues/236#issuecomment-359154676
 //基于weex的框架
 https://github.com/bmfe
+//weex market
+https://market.dotwe.org/ext/list.htm#15
