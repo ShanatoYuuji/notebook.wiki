@@ -28,3 +28,10 @@ https://www.cnblogs.com/gl-developer/p/6170423.html
 https://www.linuxprobe.com/mybatis-resultmap.html
 //mongodb批量导入bosn json
 https://blog.csdn.net/alex_bean/article/details/75066745
+//mysql执行sql文件日期类型导入出错
+mysql.ini文件
+
+sql_mode=STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+explicit_defaults_for_timestamp = true
+
+增加这个explicit_defaults_for_timestamp = true 重启mysql再导入试试
