@@ -26,3 +26,5 @@ https://blog.csdn.net/qh_java/article/details/50755655
 https://www.cnblogs.com/gl-developer/p/6170423.html
 //resultMap去重
 https://www.linuxprobe.com/mybatis-resultmap.html
+//mongodb批量导入bosn json
+https://blog.csdn.net/alex_bean/article/details/75066745
