@@ -75,3 +75,5 @@ KeyPairGenerator
 https://blog.csdn.net/nomoneyhua/article/details/52327870
 //native
 https://www.cnblogs.com/b3051/p/7484501.html
+//maven更改外部仓库
+https://www.cnblogs.com/mvilplss/p/6102472.html
